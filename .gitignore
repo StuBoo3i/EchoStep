@@ -1,0 +1,13 @@
+/.venv/
+/output/
+__pycache__/
+.pytest_cache/
+node_modules/
+dist/
+.env*
+*.mp3
+*.wav
+*.m4a
+*.webm
+*.ogg
+*.log
