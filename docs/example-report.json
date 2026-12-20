@@ -1,0 +1,28 @@
+{
+  "reference": "Can you pick it up on the way home?",
+  "quality": "clear",
+  "summary": "整句清晰。试着把 pick it up 连成一组，保留后半句的轻重对比。",
+  "flow": [
+    {
+      "start": 2,
+      "end": 4,
+      "phrase": "pick it up",
+      "skill": "linking",
+      "status": "practice",
+      "observation": "pick 和 it 后各有一次停顿，三个词分别起音。",
+      "suggestion": "让 pick 末尾的 /k/ 直接接上 it，再顺着读到 up。",
+      "practice": "pick‿it‿UP"
+    },
+    {
+      "start": 5,
+      "end": 8,
+      "phrase": "on the way home",
+      "skill": "weak_form",
+      "status": "natural",
+      "observation": "on the 读得轻而短，way 和 home 更突出。",
+      "suggestion": "保持前轻后重的节奏，再把这个词组接回整句。",
+      "practice": "(on the) WAY HOME"
+    }
+  ],
+  "feedback": []
+}
